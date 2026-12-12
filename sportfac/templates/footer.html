@@ -11,7 +11,7 @@
         <li class="muted">·</li>
         <li><a href="{% url 'terms' %}">{% translate "Terms and conditions" %}</a></li>
       </ul>
-      <small class="hidden-print"><a href="http://www.beyondthewall.ch">Développé par Beyond the Wall, Gland</a></small>
+      {% include "credits.html" %}
     </div>
   </div>
 </footer>
